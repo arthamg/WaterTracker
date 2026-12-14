@@ -4,7 +4,13 @@
 
 WaterTracker is an experimental computer-vision application for aquatic biomonitoring, inspired by Artham Gupta's published 2025 research. It measures swimming and spatial behavior, not chemical concentrations or water safety.
 
-## Run the application
+## Try WaterTracker online
+
+**[Launch the live application](https://watertracker-ojsp.onrender.com)** · [Published research paper](https://www.irjet.net/archives/V12/i10/IRJET-V12I10119.pdf) · [Automated tests](https://github.com/arthamg/WaterTracker/actions/runs/49244287805)
+
+Hosted on Render. The free service may take a moment to wake up after inactivity. Upload a short fish recording or select Synthetic software demo to explore the interface without footage.
+
+## Run locally
 
 Python 3.10–3.12 recommended.
 
@@ -17,7 +23,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-On Windows use `.venv\\Scripts\\activate`. The app opens in your browser at http://localhost:8501. For a hosted demo, deploy this repository to Streamlit Community Cloud with `app.py` as its entry point (not GitHub Pages, which cannot run Python).
+On Windows use `.venv\\Scripts\\activate`. The app opens in your browser at http://localhost:8501. The public application is hosted on Render and automatically redeploys from the main branch.
 
 ### Analyze a recording
 
