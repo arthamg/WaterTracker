@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">WaterTracker — published pilot results</title><desc id="desc">Median speed 272.5 versus 695.7 pixels per second; spatial entropy 0.936 versus 0.698. Clean and aged water, one fish.</desc>
+<rect width="900" height="340" rx="12" fill="#102f3b"/>
+<g font-family="Arial, sans-serif" fill="#f0f8f6"><text x="30" y="36" font-size="15" letter-spacing="2" fill="#95c6bf">WATERTRACKER / PUBLISHED PILOT</text><text x="30" y="68" font-size="25" font-weight="bold">Faster movement, narrower spatial use</text>
+<rect x="30" y="94" width="410" height="204" rx="8" fill="#183e49"/><rect x="460" y="94" width="410" height="204" rx="8" fill="#183e49"/>
+<text x="50" y="124" font-size="17" font-weight="bold">Median speed (px/s)</text><text x="480" y="124" font-size="17" font-weight="bold">Normalized spatial entropy</text>
+<text x="50" y="158" font-size="13">Clean · 272.5</text><rect x="50" y="168" width="128" height="20" rx="4" fill="#79c1b3"/><text x="50" y="215" font-size="13">Aged · 695.7</text><rect x="50" y="225" width="326" height="20" rx="4" fill="#e4b477"/>
+<text x="480" y="158" font-size="13">Clean · 0.936</text><rect x="480" y="168" width="337" height="20" rx="4" fill="#79c1b3"/><text x="480" y="215" font-size="13">Aged · 0.698</text><rect x="480" y="225" width="251" height="20" rx="4" fill="#e4b477"/>
+<text x="50" y="276" font-size="19" font-weight="bold" fill="#e4b477">+155%</text><text x="480" y="276" font-size="19" font-weight="bold" fill="#e4b477">−25.4%</text>
+<text x="30" y="322" font-size="12" fill="#b4d1d0">Source: Gupta, IRJET (2025), section 4.1. One fish; one session per condition. Redrawn from reported values.</text></g></svg>
