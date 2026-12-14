@@ -98,7 +98,7 @@ def summarize(df, bounds, settings=None, bins=3):
         raise ValueError("Invalid tank bounds.")
     axes=["x","y","z"][:dimensions]
     df=df.sort_values("t").reset_index(drop=True).copy()
-    p=df[axes].to_numpy(float)
+    p=df[axes].to_numpy(dtype=float, copy=True)
     t=df.t.to_numpy(float)
     dt=np.diff(t)
     if len(t)<2 or not np.isfinite(t).all() or np.any(dt<=0):
