@@ -6,6 +6,8 @@ WaterTracker accompanies Artham Gupta's paper, [3D Markerless Tracking of a Sing
 
 ## Research
 
+![Published pilot results, redrawn from the paper](docs/published-results.svg)
+
 The pilot used front and side cameras and classical OpenCV tracking to estimate a single fish's position in three dimensions. Its objective was to explore whether locomotion and space-use metrics could help characterize changing aquarium conditions.
 
 | Published pilot metric | Clean water | Aged water |
@@ -56,6 +58,17 @@ python watertracker.py analyze trajectory.csv results --bounds 0,640,0,480,0,640
 The numerical settings above are illustrative, not recovered experimental parameters. Front x/y and one side coordinate form an approximate orthographic reconstruction; unequal scales or refraction can bias measurements. Coordinates are in cropped-image pixels. The default output is unsmoothed; missing detections are not interpolated. Detection quality, alignment, and calibration must be checked for each recording.
 
 To compare conditions, use the same coordinate bounds and units. The analysis exports speed, distance, occupancy, spatial entropy, rolling speed, straightness, turning angles and speed autocorrelation.
+
+### Synthetic demo
+
+Run the analysis independently of any video data:
+
+```bash
+python demo.py synthetic_trajectory.csv
+python watertracker.py analyze synthetic_trajectory.csv results/demo --bounds 0,640,0,480,0,640
+```
+
+Open the PNG plots and summary.json in results/demo. This synthetic trajectory is a software demonstration, not an aquarium recording or a reconstruction of the published results.
 
 ### Tests
 
