@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+results/
+*.mp4
+*.MOV
+*.mov
+*.avi
+*.csv
+*.npy
