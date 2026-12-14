@@ -113,6 +113,10 @@ python -m unittest discover -s tests -v
 
 The synthetic tests check mathematical behavior and are not experimental validation.
 
+### Real-footage smoke test
+
+The separate [real-video workflow](https://github.com/arthamg/WaterTracker/actions/workflows/real-video.yml) downloads the evaluation dataset from [Oxford's Detect+Track project](https://www.robots.ox.ac.uk/~vgg/research/fish/) and processes the first five clips in filename order (up to 30 seconds each). Run locally with `python real_video_smoke.py`. It saves a JSON report, tracked coordinates, and sampled foreground previews. It is a software robustness check, not a ground-truth evaluation of fish identity or water quality. The public dataset does not include compatible clean-water baseline summaries or water-chemistry labels, so no water-quality assessment is made. Source: Dutta et al., *Royal Society Open Science* (2025), [DOI: 10.1098/rsos.242086](https://doi.org/10.1098/rsos.242086), CC BY-NC 4.0. Original videos are downloaded temporarily and are not committed.
+
 ## Publication and limitations
 
 See [the published paper](https://www.irjet.net/archives/V12/i10/IRJET-V12I10119.pdf) for the original study and figures. The reconstructed pipeline has not been run against the original multi-gigabyte recordings or shown to reproduce the reported values. No raw recordings are redistributed here. The approach is not a validated water-quality detector.
